@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel='stylesheet' type='text/css' media='screen' href='login.css'>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <title>login</title>
+</head>
+
+<body>
+  <header class="navbar">
+
+    <a href="#" class="logo">Time<span style="color: orangered;">Zone</span></a>
+
+    <nav id="navLinks" class="nav-links">
+      <img src="closeicon.png" class="close-bar" onclick="hideMenu()">
+
+      <a href="timezone.html#home" class="active" onclick="hideMenu()">Home</a>
+      <a href="timezone.html#shp" onclick="hideMenu()">Shop</a>
+      <a href="timezone.html#about" onclick="hideMenu()">About</a>
+      <a href="timezone.html#latest" class="latest" onclick="hideMenu()">
+        Latest <span class="badge">HOT</span>
+      </a>
+
+      <li class="dropdown">
+        <div class="dropdown-header">
+          <a href="#blog" onclick="hideMenu()">Blog</a>
+          <span class="toggle-btn">+</span>
+        </div>
+        <div class="dropdown-menu">
+
+          <a href="blog.html" onclick="hideMenu()">Blog details</a>
+        </div>
+      </li>
+
+      <li class="dropdown">
+        <div class="dropdown-header">
+          <a href="#">Page</a>
+          <span class="toggle-btn">+</span>
+        </div>
+        <div class="dropdown-menu">
+
+          <a href="login.html" onclick="hideMenu()">Login</a>
+          <a href="cart.html" onclick="hideMenu()">Cart</a>
+          <a href="element.html" onclick="hideMenu()">Element</a>
+          <a href="confirmation.html" onclick="hideMenu()">Confirmation</a>
+        </div>
+      </li>
+
+      <a href="#contact" class="contact-link" onclick="hideMenu()">Contact</a>
+    </nav>
+
+    <div class="right-section">
+      <div class="nav-icons">
+        <i class="fa fa-user"></i>
+        <i class="fa fa-shopping-cart"></i>
+        <i class="fa fa-search"></i>
+      </div>
+
+      <img src="menubar.png" class="menu-bar" onclick="showMenu()">
+    </div>
+
+
+  </header>
+
+  <section class="main-sec">
+    <h1>Login</h1>
+
+  </section>
+
+  <section class="login-sec">
+
+    <div class="login-part">
+      <h2> New to our Shop ?</h2>
+      <p>There are advances being made in science and technology<br> everyday, and a good example of this is the</p>
+      <button class="btn">CREATE AN ACCOUNT</button>
+    </div>
+
+
+    <div class="login-form">
+      <form>
+        <h1>Welcome Back!<br>
+          Please sign in now</h1>
+
+        <input type="text" placeholder="Username" required>
+        <input type="password" placeholder="Password" required>
+
+        <div class="form-extra">
+          <label>
+            <input type="checkbox"> Remember me
+          </label>
+
+        </div>
+
+        <button type="submit" class="log-btn">LOG IN</button>
+        <span class="forgot">Forgot Password?</span>
+      </form>
+    </div>
+
+  </section>
+
+
+
+  <footer id="contact" class="footer">
+
+    <div class="footer-container">
+
+
+      <div class="footer-box">
+        <h3>TimeZone</h3>
+
+        <p>Asorem ipsum adipolor sdit amet, consectetur<br> adipisicing elitcf sed do eiusmod tem.</p>
+      </div>
+
+
+      <div class="footer-box center">
+        <h2>Quick links</h2>
+
+        <p>
+          About
+          Offers & Discounts
+          Get Coupon
+          Contact Us
+        </p>
+      </div>
+      <div class="footer-box nexttocenter">
+        <h2>New Products</h2>
+
+        <p>
+          Woman Cloth
+          Fashion Accessories
+          Man Accessories
+          Rubber made Toys
+        </p>
+      </div>
+
+      <div class="footer-box">
+        <h3>Support</h3>
+
+        <p>Everyday</p>
+        <p>10.00 Am - 10.00 Pm</p>
+      </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+      <p>© 2026 All Rights Reserved By Free Html Templates</p>
+      <p>© Distributed By ThemeWagon</p>
+      <div class="social-icons">
+        <a href="#">f</a>
+        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#">in</a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#">p</a>
+      </div>
+    </div>
+    </div>
+
+
+
+  </footer>
+
+
+
+  <script src="login.js">
+
+  </script>
+</body>
+
+</html>

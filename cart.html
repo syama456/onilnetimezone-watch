@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel='stylesheet' type='text/css' media='screen' href='cart.css'>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <title>cart</title>
+</head>
+
+<body>
+  <header class="navbar">
+
+    <a href="#" class="logo">Time<span style="color: orangered;">Zone</span></a>
+
+    <nav id="navLinks" class="nav-links">
+      <img src="closeicon.png" class="close-bar" onclick="hideMenu()">
+
+      <a href="timezone.html#home" class="active" onclick="hideMenu()">Home</a>
+      <a href="timezone.html#shop" onclick="hideMenu()">Shop</a>
+      <a href="timezone.html#about" onclick="hideMenu()">About</a>
+      <a href="timezone.html#latest" class="latest" onclick="hideMenu()">
+        Latest <span class="badge">HOT</span>
+      </a>
+
+      <li class="dropdown">
+        <div class="dropdown-header">
+          <a href="#blog" onclick="hideMenu()">Blog</a>
+          <span class="toggle-btn">+</span>
+        </div>
+        <div class="dropdown-menu">
+
+          <a href="blog.html#blog" onclick="hideMenu()">Blog details</a>
+        </div>
+      </li>
+
+      <li class="dropdown">
+        <div class="dropdown-header">
+          <a href="#">Page</a>
+          <span class="toggle-btn">+</span>
+        </div>
+        <div class="dropdown-menu">
+
+          <a href="login.html" onclick="hideMenu()">Login</a>
+          <a href="cart.html" onclick="hideMenu()">Cart</a>
+          <a href="element.html" onclick="hideMenu()">Element</a>
+          <a href="confirmation.html" onclick="hideMenu()">Confirmation</a>
+        </div>
+      </li>
+
+      <a href="#contact" onclick="hideMenu()" class="contact-link">Contact</a>
+    </nav>
+
+    <div class="right-section">
+      <div class="nav-icons">
+        <i class="fa fa-user"></i>
+        <i class="fa fa-shopping-cart"></i>
+        <i class="fa fa-search"></i>
+      </div>
+
+      <img src="menubar.png" class="menu-bar" onclick="showMenu()">
+    </div>
+
+
+  </header>
+
+  <section class="main-sec">
+    <h1>Cart</h1>
+
+  </section>
+
+  <section class="cart">
+
+    <div class="cart-item">
+      <img src="casio7.jpg" alt="product">
+
+      <div class="cart-details">
+        <h3>Minimalistic shop for multipurpose use</h3>
+        <p class="price">$360.00</p>
+
+        <div class="quantity">
+          <button class="minus">-</button>
+          <span class="qty">1</span>
+          <button class="plus">+</button>
+        </div>
+
+        <p class="total">$720.00</p>
+      </div>
+    </div>
+
+    <div class="cart-item">
+      <img src="rolex.jpg" alt="product">
+
+      <div class="cart-details">
+        <h3>Minimalistic shop for multipurpose use</h3>
+        <p class="price">$360.00</p>
+
+        <div class="quantity">
+          <button class="minus">-</button>
+          <span class="qty">1</span>
+          <button class="plus">+</button>
+        </div>
+
+        <p class="total">$720.00</p>
+      </div>
+    </div>
+
+    <div class="cart-actions">
+      <button class="update">Update Cart</button>
+      <button class="coupon">Close Coupon</button>
+    </div>
+
+  </section>
+
+  <footer id="contact" class="footer">
+
+    <div class="footer-container">
+
+
+      <div class="footer-box">
+        <h3>TimeZone</h3>
+
+        <p>Asorem ipsum adipolor sdit amet, consectetur<br> adipisicing elitcf sed do eiusmod tem.</p>
+      </div>
+
+
+      <div class="footer-box center">
+        <h2>Quick links</h2>
+
+        <p>
+          About
+          Offers & Discounts
+          Get Coupon
+          Contact Us
+        </p>
+      </div>
+      <div class="footer-box nexttocenter">
+        <h2>New Products</h2>
+
+        <p>
+          Woman Cloth
+          Fashion Accessories
+          Man Accessories
+          Rubber made Toys
+        </p>
+      </div>
+
+      <div class="footer-box">
+        <h3>Support</h3>
+
+        <p>Everyday</p>
+        <p>10.00 Am - 10.00 Pm</p>
+      </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+      <p>© 2026 All Rights Reserved By Free Html Templates</p>
+      <p>© Distributed By ThemeWagon</p>
+      <div class="social-icons">
+        <a href="#">f</a>
+        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#">in</a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#">p</a>
+      </div>
+    </div>
+    </div>
+
+
+
+  </footer>
+
+
+
+  <script src="cart.js">
+
+  </script>
+</body>
+
+</html>

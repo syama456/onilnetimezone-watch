@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel='stylesheet' type='text/css' media='screen' href='element.css'>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <title>element</title>
+</head>
+
+<body>
+  <header class="navbar">
+
+    <a href="#" class="logo">Time<span style="color: orangered;">Zone</span></a>
+
+    <nav id="navLinks" class="nav-links">
+      <img src="closeicon.png" class="close-bar" onclick="hideMenu()">
+
+      <a href="timezone.html#home" class="active" onclick="hideMenu()">Home</a>
+      <a href="timezone.html#shop" onclick="hideMenu()">Shop</a>
+      <a href="timezone.html#about" onclick="hideMenu()">About</a>
+      <a href="timezone.html#latest" class="latest" onclick="hideMenu()">
+        Latest <span class="badge">HOT</span>
+      </a>
+
+      <li class="dropdown">
+        <div class="dropdown-header">
+          <a href=#blog onclick="hideMenu()">Blog</a>
+          <span class="toggle-btn">+</span>
+        </div>
+        <div class="dropdown-menu">
+
+          <a href="blog.html#blog" onclick="hideMenu()">Blog details</a>
+        </div>
+      </li>
+
+      <li class="dropdown">
+        <div class="dropdown-header">
+          <a href="#">Page</a>
+          <span class="toggle-btn">+</span>
+        </div>
+        <div class="dropdown-menu">
+
+          <a href="login.html" onclick="hideMenu()">Login</a>
+          <a href="cart.html" onclick="hideMenu()">Cart</a>
+          <a href="element.html" onclick="hideMenu()">Element</a>
+          <a href="confirmation.html" onclick="hideMenu()">Confirmation</a>
+        </div>
+      </li>
+
+      <a href="#contact" class="contact-link" onclick="hideMenu()">Contact</a>
+    </nav>
+
+    <div class="right-section">
+      <div class="nav-icons">
+        <i class="fa fa-user"></i>
+        <i class="fa fa-shopping-cart"></i>
+        <i class="fa fa-search"></i>
+      </div>
+
+      <img src="menubar.png" class="menu-bar" onclick="showMenu()">
+    </div>
+
+
+  </header>
+
+  <section class="main-sec">
+    <h1>Element</h1>
+
+  </section>
+
+  <div class="text">
+    <h2>Text Sample</h2>
+
+    <p>
+      Every avid independent filmmaker has a <b>bold</b> vision about making that
+      <i>interesting</i> documentary<br> or short film to show off their creative prowess.
+      Many have great ideas and want to<br> “wow” the audience or video renters with their big project.
+      But once you have the film <sub>in the can</sub> (no easy feat), how do you move from a
+      <s>stack</s> of master DVDs<br> with the <span class="underline">underlined</span> handwritten title
+      inside a second-hand CD case to <br>a pile of cardboard boxes full of shiny, retail-ready DVDs
+      with UPC barcodes and polywrap sitting on your doorstep?
+    </p>
+  </div>
+
+
+  <section class="buttons">
+    <h2>Sample Buttons</h2>
+
+    <div class="btn-row">
+      <button class="btn default">Default</button>
+      <button class="btn primary">Primary</button>
+      <button class="btn success">Success</button>
+      <button class="btn info">Info</button>
+      <button class="btn warning">Warning</button>
+      <button class="btn danger">Danger</button>
+      <button class="btn link">Link</button>
+      <button class="btn disable" disabled>Disable</button>
+    </div>
+
+    <div class="btn-row outline">
+      <button class="btn default-outline">Default</button>
+      <button class="btn primary-outline">Primary</button>
+      <button class="btn success-outline">Success</button>
+      <button class="btn info-outline">Info</button>
+      <button class="btn warning-outline">Warning</button>
+      <button class="btn danger-outline">Danger</button>
+      <button class="btn link">Link</button>
+      <button class="btn disable-outline" disabled>Disable</button>
+    </div>
+
+
+    <div class="btn-row">
+      <button class="btn default">Default</button>
+      <button class="btn primary">Primary</button>
+      <button class="btn success">Success</button>
+      <button class="btn info">Info</button>
+      <button class="btn warning">Warning</button>
+      <button class="btn danger">Danger</button>
+      <button class="btn link">Link</button>
+      <button class="btn disable" disabled>Disable</button>
+    </div>
+
+
+    <div class="btn-row outline">
+      <button class="btn default-outline">Default</button>
+      <button class="btn primary-outline">Primary</button>
+      <button class="btn success-outline">Success</button>
+      <button class="btn info-outline">Info</button>
+      <button class="btn warning-outline">Warning</button>
+      <button class="btn danger-outline">Danger</button>
+      <button class="btn link">Link</button>
+      <button class="btn disable-outline" disabled>Disable</button>
+    </div>
+
+  </section>
+
+
+
+  <section class="testimonial">
+    <div class="testimonial-left">
+      <h1>
+        Right Aligned
+
+      </h1>
+      <p class="main-para">Enim ad minim veniam, quis nostrud exercitation <br>ullamco laboris nisi ut aliquip ex ea
+        commodo<br>
+        consequat. Duis aute irure dolor<br> in reprehenderit in voluptate velit esse.
+
+      </p>
+
+    </div>
+
+    <div class="testimonial-right">
+      <img src="ground.avif">
+    </div>
+
+  </section>
+
+
+
+  <section class="testimonial reverse">
+    <div class="testimonial-left">
+      <h1>
+        Left Aligned
+
+      </h1>
+      <p class="main-para">Enim ad minim veniam, quis nostrud exercitation <br>ullamco laboris nisi ut aliquip ex ea
+        commodo<br>
+        consequat. Duis aute irure dolor<br> in reprehenderit in voluptate velit esse.
+
+      </p>
+
+    </div>
+
+    <div class="testimonial-right">
+      <img src="girl.jpg">
+    </div>
+  </section>
+
+
+
+  <footer id="contact" class="footer">
+
+    <div class="footer-container">
+
+
+      <div class="footer-box">
+        <h3>TimeZone</h3>
+
+        <p>Asorem ipsum adipolor sdit amet, consectetur<br> adipisicing elitcf sed do eiusmod tem.</p>
+      </div>
+
+
+      <div class="footer-box center">
+        <h2>Quick links</h2>
+
+        <p>
+          About
+          Offers & Discounts
+          Get Coupon
+          Contact Us
+        </p>
+      </div>
+      <div class="footer-box nexttocenter">
+        <h2>New Products</h2>
+
+        <p>
+          Woman Cloth
+          Fashion Accessories
+          Man Accessories
+          Rubber made Toys
+        </p>
+      </div>
+
+      <div class="footer-box">
+        <h3>Support</h3>
+
+        <p>Everyday</p>
+        <p>10.00 Am - 10.00 Pm</p>
+      </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+      <p>© 2026 All Rights Reserved By Free Html Templates</p>
+      <p>© Distributed By ThemeWagon</p>
+      <div class="social-icons">
+        <a href="#">f</a>
+        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#">in</a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#">p</a>
+      </div>
+    </div>
+    </div>
+
+
+
+  </footer>
+
+
+
+  <script src="element.js">
+
+  </script>
+</body>
+
+</html>

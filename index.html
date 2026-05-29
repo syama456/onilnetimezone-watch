@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>timezone</title>
+  <link rel='stylesheet' type='text/css' media='screen' href='timezone.css'>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+  <header class="navbar">
+
+    <a href="#" class="logo">Time<span style="color: orangered;">Zone</span></a>
+
+    <nav id="navLinks" class="nav-links">
+      <img src="closeicon.png" class="close-bar" onclick="hideMenu()">
+
+      <a href="#" class="active" onclick="hideMenu()">Home</a>
+      <a href="#shop" onclick="hideMenu()">Shop</a>
+      <a href="#about" onclick="hideMenu()">About</a>
+      <a href="#latest" class="latest" onclick="hideMenu()">
+        Latest <span class="badge">HOT</span>
+      </a>
+      <li class="dropdown">
+        <div class="dropdown-header">
+          <a href="#blog" onclick="hideMenu()">Blog</a>
+          <span class="toggle-btn">+</span>
+        </div>
+        <div class="dropdown-menu">
+
+          <a href="blog.html" onclick="hideMenu()">Blog details</a>
+        </div>
+      </li>
+
+      <li class="dropdown">
+        <div class="dropdown-header">
+          <a href="#">Page</a>
+          <span class="toggle-btn">+</span>
+        </div>
+        <div class="dropdown-menu">
+
+          <a href="login.html" onclick="hideMenu()">Login</a>
+          <a href="cart.html" onclick="hideMenu()">Cart</a>
+          <a href="element.html" onclick="hideMenu()">Element</a>
+          <a href="confirmation.html" onclick="hideMenu()">Confirmation</a>
+        </div>
+      </li>
+
+      <a href="#contact" onclick="hideMenu()" class="contact-link">Contact</a>
+    </nav>
+
+    <div class="right-section">
+      <div class="nav-icons">
+        <i class="fa fa-user"></i>
+        <i class="fa fa-shopping-cart"></i>
+        <i class="fa fa-search"></i>
+      </div>
+
+      <img src="menubar.png" class="menu-bar" onclick="showMenu()">
+    </div>
+
+
+  </header>
+
+  <section class="main-sec">
+    <div class="main-leftsec">
+      <h1>
+        Select Your New Perfect style
+
+      </h1>
+      <p class="main-para">lets make your hand attractive among them</p>
+      <button class="btn">Shop now</button>
+    </div>
+    <div class="main-rightsec">
+      <img src="rolex2.jpg">
+    </div>
+  </section>
+
+  <section id="shop" class="new-arrival">
+    <h1>New Arrivals</h1>
+    <section class="products">
+
+
+      <div class="product-card">
+        <img src="rolex.jpg" alt="">
+        <h3>Thermo Ball Etip Gloves</h3>
+        <p class="price">$ 45,743</p>
+      </div>
+
+      <div class="product-card">
+        <img src="rolex3.jpg" alt="">
+        <h3>Thermo Ball Etip Gloves</h3>
+        <p class="price">$ 45,743</p>
+      </div>
+
+      <div class="product-card">
+        <img src="casio7.jpg" alt="">
+        <h3>Thermo Ball Etip Gloves</h3>
+        <p class="price">$ 45,743</p>
+      </div>
+
+    </section>
+  </section>
+
+  <div class="item-container">
+    <div class="item-container-left">
+      <img src="casio.jpg" alt="Dark aesthetic watch with headphones">
+    </div>
+    <div class="item-container-center">
+      <img src="casio2.jpg" alt="Black watch on wrist from above">
+    </div>
+    <div class="item-container-right">
+      <img src="casio3.jpg" alt="Daniel Wellington watch with compass">
+    </div>
+    <div class="item-container-bottom-right">
+      <img src="casio4.jpg" alt="Gold watch with denim and tattoos">
+    </div>
+  </div>
+
+  <section id="latest" class="popular-item-container">
+    <h1> Popular items</h1>
+    <p>hey its your time to get in new life u like fasturated .ok now listen feel amazing to u get time.</p>
+
+    <div class="menu-card">
+      <div class="card-img">
+        <img src="rolex2.jpg">
+        <i class="fa-regular fa-heart fav"></i>
+      </div>
+
+      <div class="card-content">
+        <h3>Thermo Ball Etip Gloves</h3>
+        <div class="price-cart"><span>$45,743</span></div>
+      </div>
+
+      <button class="add-to-cart">Add to cart</button>
+    </div>
+
+
+    <div class="menu-card">
+      <div class="card-img">
+        <img src="rolex.jpg">
+        <i class="fa-regular fa-heart fav"></i>
+      </div>
+
+      <div class="card-content">
+        <h3>Thermo Ball Etip Gloves</h3>
+        <div class="price-cart"><span>$45,743</span></div>
+      </div>
+
+      <button class="add-to-cart">Add to cart</button>
+    </div>
+
+    <div class="menu-card">
+      <div class="card-img">
+        <img src="rolex3.jpg">
+        <i class="fa-regular fa-heart fav"></i>
+      </div>
+
+      <div class="card-content">
+        <h3>Thermo Ball Etip Gloves</h3>
+        <div class="price-cart"><span>$45,743</span></div>
+      </div>
+
+      <button class="add-to-cart">Add to cart</button>
+    </div>
+
+    <div class="menu-card">
+      <div class="card-img">
+        <img src="casio3.jpg">
+        <i class="fa-regular fa-heart fav"></i>
+      </div>
+
+      <div class="card-content">
+        <h3>Thermo Ball Etip Gloves</h3>
+        <div class="price-cart"><span>$45,743</span></div>
+      </div>
+
+      <button class="add-to-cart">Add to cart</button>
+    </div>
+
+    <div class="menu-card">
+      <div class="card-img">
+        <img src="casio4.jpg">
+        <i class="fa-regular fa-heart fav"></i>
+      </div>
+
+      <div class="card-content">
+        <h3>Thermo Ball Etip Gloves</h3>
+        <div class="price-cart"><span>$45,743</span></div>
+      </div>
+
+      <button class="add-to-cart">Add to cart</button>
+    </div>
+
+    <div class="menu-card">
+      <div class="card-img">
+        <img src="casio5.jpg">
+        <i class="fa-regular fa-heart fav"></i>
+      </div>
+
+      <div class="card-content">
+        <h3>Thermo Ball Etip Gloves</h3>
+        <div class="price-cart"><span>$45,743</span></div>
+      </div>
+
+      <button class="add-to-cart">Add to cart</button>
+    </div>
+
+    <div class="view-more">
+      View more Product
+    </div>
+  </section>
+
+  <section id="about" class="video-sec">
+
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/mNcL5gmNdPM?si=eK-uOiKjb-fiZhEE"
+      title="YouTube video player" frameborder="0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      referrerpolicy="strict-origin-when-cross-origin" allowfullscreen> </iframe>
+
+    <div class="next-video">
+      <span class="small-video">Next video</span>
+    </div>
+
+
+  </section>
+
+  <section class="testimonial">
+    <div class="testimonial-left">
+      <h1>
+        Watch of Choice
+
+      </h1>
+      <p class="main-para">Enim ad minim veniam, quis nostrud exercitation <br>ullamco laboris nisi ut aliquip ex ea
+        commodo<br>
+        consequat. Duis aute irure dolor<br> in reprehenderit in voluptate velit esse.
+
+      </p>
+      <button class="shopbtn">Show Watches</button>
+      <div class="error-msg"></div>
+    </div>
+
+    <div class="testimonial-right">
+      <img src="rolex2.jpg">
+    </div>
+
+  </section>
+
+
+  <section id="blog" class="testimonial reverse">
+    <div class="testimonial-left">
+      <h1>
+        Watch of Choice
+
+      </h1>
+      <p class="main-para">Enim ad minim veniam, quis nostrud exercitation <br>ullamco laboris nisi ut aliquip ex ea
+        commodo<br>
+        consequat. Duis aute irure dolor<br> in reprehenderit in voluptate velit esse.
+
+      </p>
+      <button class="shopbtn">Show Watches</button>
+      <div class="error-msg"></div>
+    </div>
+
+    <div class="testimonial-right">
+      <img src="rolex2.jpg">
+    </div>
+  </section>
+
+  <section class="shipping-sec">
+
+    <div class="free-shipping">
+      <i class="fa-solid fa-box"></i>
+      <h3>Free Shipping Method</h3>
+      <p>aorem ixpsacdolor sit ameasecur<br> adipisicing elitsf edasd.</p>
+    </div>
+
+    <div class="secure-pay">
+      <i class="fa-solid fa-lock"></i>
+      <h3>Secure Payment Method</h3>
+      <p>aorem ixpsacdolor sit ameasecur <br>adipisicing elitsf edasd.</p>
+    </div>
+
+    <div class="return-shipping">
+      <i class="fa-brands fa-brave-reverse"></i>
+      <h3>Return Shipping Method</h3>
+      <p>aorem ixpsacdolor sit ameasecur<br> adipisicing elitsf edasd.</p>
+    </div>
+  </section>
+
+
+  <footer id="contact" class="footer">
+
+    <div class="footer-container">
+
+
+      <div class="footer-box">
+        <h3>TimeZone</h3>
+
+        <p>Asorem ipsum adipolor sdit amet, consectetur<br> adipisicing elitcf sed do eiusmod tem.</p>
+      </div>
+
+
+      <div class="footer-box center">
+        <h2>Quick links</h2>
+
+        <p>
+          About
+          Offers & Discounts
+          Get Coupon
+          Contact Us
+        </p>
+      </div>
+      <div class="footer-box nexttocenter">
+        <h2>New Products</h2>
+
+        <p>
+          Woman Cloth
+          Fashion Accessories
+          Man Accessories
+          Rubber made Toys
+        </p>
+      </div>
+
+      <div class="footer-box">
+        <h3>Support</h3>
+
+        <p>Everyday</p>
+        <p>10.00 Am - 10.00 Pm</p>
+      </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+      <p>© 2026 All Rights Reserved By Free Html Templates</p>
+      <p>© Distributed By ThemeWagon</p>
+      <div class="social-icons">
+        <a href="#">f</a>
+        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#">in</a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#">p</a>
+      </div>
+    </div>
+    </div>
+
+
+
+  </footer>
+  <script src="timezone.js">
+
+  </script>
+
+</body>
+
+</html>
