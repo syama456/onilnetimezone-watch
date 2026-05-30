@@ -629,6 +629,30 @@ li {
   color: #ccc;
 }
 
+
+@media (max-width: 1024px) {
+
+  .navbar {
+    padding: 20px 5%;
+  }
+
+  .nav-links {
+    gap: 20px;
+  }
+
+  .nav-links a {
+    font-size: 16px;
+  }
+
+  .logo {
+    font-size: 24px;
+  }
+
+  .right-section {
+    gap: 10px;
+  }
+}
+
 @media (max-width: 768px) {
 
   .menu-bar {
@@ -687,7 +711,8 @@ li {
     color: rgb(22, 17, 17);
   }
 
-  .dropdown.active~.contact-link {
+
+  .page-dropdown.active~.contact-link {
     margin-top: 150px;
   }
 
